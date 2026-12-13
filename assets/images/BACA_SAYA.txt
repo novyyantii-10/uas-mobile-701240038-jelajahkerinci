@@ -1,0 +1,12 @@
+Taruh foto destinasi di folder ini dengan nama PERSIS seperti berikut (format .jpg, lebar ±1200px, ukuran < 500 KB):
+
+gunung_kerinci.jpg
+danau_gunung_tujuh.jpg
+danau_kaco.jpg
+telun_berasap.jpg
+kebun_teh_kayu_aro.jpg
+danau_kerinci.jpg
+desa_lempur.jpg
+
+Jika foto belum ada, aplikasi tetap jalan (muncul warna kategori + ikon).
+Catat sumber setiap foto (misal Wikimedia Commons / Unsplash / foto sendiri) di README & laporan.

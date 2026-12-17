@@ -1,17 +1,19 @@
-# jelajah_kerinci
+# JelajahKerinci
 
-A new Flutter project.
+Aplikasi wisata Kabupaten Kerinci berbasis Flutter dan SQLite untuk tugas UAS Pemrograman Mobile (Semester 5).
 
-## Getting Started
+## Identitas Mahasiswa
+- **Nama:** Novi Yanti
+- **NIM:** 701240038
+- **Mata Kuliah:** Pemrograman Mobile
 
-This project is a starting point for a Flutter application.
+## Lingkungan Pengembangan
+- **Framework:** Flutter 3.x
+- **Database Lokal:** SQLite (`sqflite`)
+- **Perangkat Uji:** Android 15
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kelengkapan Proyek & Luaran UAS
+- Kode sumber utama dan aset aplikasi (`lib/`, `assets/`, `android/`, dll.)
+- Tangkapan layar aplikasi (`screenshots/`)
+- Laporan praktikum/UAS (`laporan/NOVIYANTI_701240038_PraktikumSQLite_.pdf`)
+- File APK dan video demonstrasi aplikasi (ditautkan pada pengumpulan UAS)
